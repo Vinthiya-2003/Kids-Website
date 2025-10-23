@@ -1,0 +1,32 @@
+{% extends "main/base.html" %}
+{% load static %}
+{% block title %}Library | KidsReading{% endblock %}
+
+{% block content %}
+<div class="container my-5">
+    <div class="text-center mb-3">
+        <h3 class="fw-bold text-primary">Welcome to our library</h3>
+        <p>Explore 1000+ award-winning titles from publishers like Simon &amp; Schuster, Candlewick Press, ABRAMS, and more.</p>
+        <form action="{% url 'login' %}" method="get" style="display: inline;">
+            <button type="submit" class="btn btn-warning px-4 mb-3" style="border-radius:8px;">START BOOK CHAT</button>
+        </form>
+    </div>
+    <div style="background: #c5e5f5; border-radius:12px;">
+        <div class="py-2 px-3 d-flex justify-content-end">
+            <button class="btn btn-sm btn-warning fw-bold">AGE &gt;</button>
+        </div>
+        <div class="row row-cols-2 row-cols-sm-3 row-cols-md-5 g-3 px-3 pb-4">
+            {% for book in books %}
+            <div class="col">
+                <div class="card border-0 shadow-sm h-100">
+                    <img src="{% static book.img %}" class="card-img-top img-fluid" style="height:160px;object-fit:cover;" alt="{{ book.title }}">
+                </div>
+            </div>
+            {% endfor %}
+        </div>
+        <div class="d-flex justify-content-center pb-3">
+            <button class="btn btn-warning mt-2 px-4" style="border-radius:8px;">LOAD MORE</button>
+        </div>
+    </div>
+</div>
+{% endblock %}

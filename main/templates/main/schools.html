@@ -1,0 +1,82 @@
+{% extends "main/base.html" %}
+{% load static %}
+{% block title %}School Program | KidsReading{% endblock %}
+
+{% block content %}
+<div class="container-fluid px-0" style="background: #144276;">
+    <div class="row align-items-center px-0 py-5">
+        <div class="col-md-6 offset-md-1 text-white mb-4">
+            <h3 class="fw-bold mb-2">Introducing the Guest Reader Program</h3>
+            <p class="mb-3">
+                Our FREE program combines videochat technology with over 1,000 interactive, digitized books to help volunteers read to their child's class anytime, from anywhere.<br>
+                <span class="fw-bold">FREE for Teachers & Volunteers</span>
+            </p>
+            <a href="#" class="btn btn-warning fw-bold px-4">LEARN MORE</a>
+        </div>
+        <div class="col-md-5 px-md-0 px-4">
+            <!-- Replace with real video embed as needed -->
+            <div class="ratio ratio-16x9 mb-2">
+                <iframe src="https://player.vimeo.com/video/123456789?autoplay=0" allowfullscreen></iframe>
+            </div>
+        </div>
+    </div>
+</div>
+
+<div class="container my-5">
+    <div class="text-center mb-5">
+        <h4 class="fw-bold">How will you use the program?</h4>
+    </div>
+    <div class="row justify-content-center mb-5 g-4">
+        <!-- Card 1 -->
+        <div class="col-md-4">
+            <div class="card border-0 shadow py-4 h-100 text-center">
+                <img src="{% static 'image/parent.jpg' %}" alt="Parent" class="mx-auto mb-2" style="width:70px;">
+                <div class="fw-bold fs-6 mb-2">I'm a parent/guardian</div>
+                <div class="mb-3 text-muted small">Wanting to share this program with my child's class.</div>
+                <a href="#" class="btn btn-outline-warning px-4">SHARE DETAILS</a>
+            </div>
+        </div>
+        <!-- Card 2 -->
+        <div class="col-md-4">
+            <div class="card border-0 shadow py-4 h-100 text-center">
+                <img src="{% static 'image/teacher.jpg' %}" alt="Teacher" class="mx-auto mb-2" style="width:70px;">
+                <div class="fw-bold fs-6 mb-2">I'm a teacher</div>
+                <div class="mb-3 text-muted small">Excited to use this program in my classroom.</div>
+                <a href="#" class="btn btn-warning px-4">LEARN MORE</a>
+            </div>
+        </div>
+        <!-- Card 3 -->
+        <div class="col-md-4">
+            <div class="card border-0 shadow py-4 h-100 text-center">
+                <img src="{% static 'image/admin.jpg' %}" alt="Administrator" class="mx-auto mb-2" style="width:70px;">
+                <div class="fw-bold fs-6 mb-2">I'm an administrator</div>
+                <div class="mb-3 text-muted small">Seeking further info for my school or district.</div>
+                <a href="#" class="btn btn-outline-warning px-4">REACH OUT NOW</a>
+            </div>
+        </div>
+    </div>
+    <div class="text-center mb-4">
+        <h5 class="fw-bold">Getting started is easy as 1-2-read!</h5>
+    </div>
+    <div class="row text-center justify-content-center gy-5">
+        <div class="col-md-4">
+            <img src="{% static 'image/step1.jpg' %}" alt="Step 1" class="mb-2" style="width:90px;">
+            <div class="fw-bold mb-1 text-primary">STEP 1</div>
+            <div class="fw-bold mb-2">Set up your FREE account</div>
+            <div class="small text-muted">Using the Teacher Code, build out on the Guest Reader Program page. Then invite your child’s teacher.</div>
+        </div>
+        <div class="col-md-4">
+            <img src="{% static 'image/step 2.jpg' %}" alt="Step 2" class="mb-2" style="width:90px;">
+            <div class="fw-bold mb-1 text-primary">STEP 2</div>
+            <div class="fw-bold mb-2">Choose a timeslot</div>
+            <div class="small text-muted">Select one that matches your schedule, book the spot, and be ready to read! We’ll handle the rest.</div>
+        </div>
+        <div class="col-md-4">
+            <img src="{% static 'image/step3.jpg' %}" alt="Step 3" class="mb-2" style="width:90px;">
+            <div class="fw-bold mb-1 text-primary">STEP 3</div>
+            <div class="fw-bold mb-2">Enjoy story time together!</div>
+            <div class="small text-muted">Digitized storybooks, live volunteers, and secure online environment — everyone joins the class when the story begins.</div>
+        </div>
+    </div>
+</div>
+{% endblock %}

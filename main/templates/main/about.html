@@ -1,0 +1,41 @@
+{% extends "main/base.html" %}
+{% load static %}
+{% block title %}About | BookChat{% endblock %}
+
+{% block content %}
+<div class="container my-5">
+    <div class="row align-items-center mb-5">
+        <div class="col-md-7">
+            <h4 class="text-primary fw-bold">This is how our story begins</h4>
+            <p>In 2020, Readoe founder Colsy Neuenschwander and his family moved 1500 miles away—and quickly realized video calls alone weren’t enough to keep his son and son’s grandparents connected.</p>
+            <p>To bridge this distance, Colsy turned to the power of stories. Combining beautifully digitized books with video chat technology, Readoe launched their first year, and BookChat was patented in 2022. Since then, Readoe has been committed to fostering the joy of reading between loved ones—near and far.</p>
+        </div>
+        <div class="col-md-5">
+            <div class="ratio ratio-16x9">
+                <!-- Replace src with your video/image -->
+                <iframe src="https://www.youtube.com/embed/your_video_id" allowfullscreen></iframe>
+            </div>
+        </div>
+    </div>
+    
+    <div class="row align-items-center py-5" style="background: #c5e5f5;">
+        <div class="col-md-5 text-center mb-3 mb-md-0">
+            <img src="{% static 'image/partner-aarp.jpg' %}" class="img-fluid" alt="Book Stack">
+        </div>
+        <div class="col-md-7">
+            <h5 class="fw-bold text-primary">Thousands of books for the whole family</h5>
+            <p>BookChat gives families a way to spend quality time together, even when they can’t. We are passionate about sharing our favorite high-quality books that educate, entertain, and encourage little ones to let their imaginations run wild.</p>
+        </div>
+    </div>
+
+    <div class="row align-items-center mt-5">
+        <div class="col-md-7">
+            <h5 class="fw-bold text-primary">Turn screen time into storytime</h5>
+            <p>BookChat lets either side of the video call flip through the pages of a picture book easily. This interactive experience surprises kids and relatives—so much that it’s no surprise that 80%+ of users prefer BookChat over other video chat services to connect with their loved ones.</p>
+        </div>
+        <div class="col-md-5 text-center">
+            <img src="{% static 'image/partner-meyer.jpg' %}" class="img-fluid rounded" alt="Kids with Tablet">
+        </div>
+    </div>
+</div>
+{% endblock %}

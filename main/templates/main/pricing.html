@@ -1,0 +1,150 @@
+{% extends 'main/base.html' %}
+{% load static %}
+{% block title %}Pricing | KidsReading{% endblock %}
+
+{% block content %}
+<div class="container my-5">
+    <div class="text-center mb-4">
+        <h4 class="fw-bold text-primary">Enjoy (way) more with KidsReading Gold</h4>
+        <p>Take advantage of our Gold Family Plan option to experience all the benefits KidsReading has to offer.</p>
+    </div>
+    <div class="row g-4 justify-content-center mb-3" style="background: #c5e5f5;">
+        <div class="col-md-4">
+            <div class="card border-0 shadow-sm">
+                <div class="card-body text-center">
+                    <h5 class="fw-bold mb-3">Free Plan</h5>
+                    <ul class="list-unstyled">
+                        <li>BookChat with the ones you love <i class="bi bi-check-lg text-success"></i></li>
+                        <li>Full Library Access <span class="text-muted small">Limited <i class="bi bi-info-circle"></i></span></li>
+                        <li>Create customized bookshelves <i class="bi bi-x-lg text-danger"></i></li>
+                        <li>Bookmarks <i class="bi bi-x-lg text-danger"></i></li>
+                        <li>Share Gold with 4 others <i class="bi bi-x-lg text-danger"></i></li>
+                    </ul>
+                    <div class="fw-bold text-primary fs-5 mt-1">FREE<br><small>Forever</small></div>
+                    <form action="{% url 'library' %}" method="get">
+                        <button type="submit" class="btn btn-outline-primary w-100 mt-2" style="border-radius:8px;">STAY FREE</button>
+                    </form>
+                </div>
+            </div>
+        </div>
+        <div class="col-md-4">
+            <div class="card border-0 shadow-sm">
+                <div class="card-body text-center">
+                    <h5 class="fw-bold mb-3">Gold Family Plan</h5>
+                    <ul class="list-unstyled">
+                        <li>BookChat with the ones you love <i class="bi bi-check-lg text-success"></i></li>
+                        <li>Full Library Access <i class="bi bi-check-lg text-success"></i></li>
+                        <li>Create customized bookshelves <i class="bi bi-check-lg text-success"></i></li>
+                        <li>Bookmarks <i class="bi bi-check-lg text-success"></i></li>
+                        <li>Share Gold with 4 others <i class="bi bi-check-lg text-success"></i></li>
+                    </ul>
+                    <div class="fw-bold text-warning fs-5 mt-1">$14.99/month<br>$99.99/annually</div>
+                    <button type="button" class="btn btn-warning w-100 mt-2" style="border-radius:8px;">FAMILY GOLD</button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <div class="py-4 px-2" style="background: #144276;">
+        <div class="text-center text-white mb-4"><h4>Gold Plan Perks</h4></div>
+        <div class="row text-center text-white">
+            <div class="col-md-4 mb-4">
+                <img src="{% static 'image/step1.jpg' %}" width="80" alt="Bookshelf">
+                <p class="fw-bold mt-2">Create customized bookshelves</p>
+                <p class="small">Keep your books organized and on display, adding as many books and shelves as you want. Only Gold Family Plan users access these tools.</p>
+            </div>
+            <div class="col-md-4 mb-4">
+                <img src="{% static 'image/step 2.jpg' %}"width="80" alt="Save your spot">
+                <p class="fw-bold mt-2">Save your spot</p>
+                <p class="small">With bedtime chats, your BookChat bookmarks that spot — just jump back in later.</p>
+            </div>
+            <div class="col-md-4 mb-4">
+                <img src="{% static 'image/step3.jpg' %}" width="80" alt="Share Gold">
+                <p class="fw-bold mt-2">Share Gold with Family</p>
+                <p class="small">Add up to 4 people on your Gold Family Plan! They’ll have the same full access to KidsReading as you.</p>
+            </div>
+        </div>
+        <div class="text-center mt-4">
+            <button class="btn btn-warning px-5 py-2 fw-bold" style="border-radius:8px;">GET STARTED FOR FREE</button>
+        </div>
+    </div>
+
+    <div class="mt-5 mb-4">
+        <div class="text-center"><h5 class="fw-bold text-primary">Frequently asked questions</h5></div>
+        <div class="accordion mt-3" id="faqAccordion">
+            <div class="accordion-item">
+                <h2 class="accordion-header" id="faq1">
+                    <button class="accordion-button" type="button" data-bs-toggle="collapse" data-bs-target="#collapse1" aria-expanded="true" aria-controls="collapse1">
+                        What are the benefits of upgrading to a Gold Membership?
+                    </button>
+                </h2>
+                <div id="collapse1" class="accordion-collapse collapse show" aria-labelledby="faq1" data-bs-parent="#faqAccordion">
+                    <div class="accordion-body">
+                        You get full access to library, custom bookshelves, bookmarks, Gold sharing, and all perks!
+                    </div>
+                </div>
+            </div>
+            <div class="accordion-item">
+                <h2 class="accordion-header" id="faq2">
+                    <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#collapse2" aria-expanded="false" aria-controls="collapse2">
+                        What is the difference between a Gold Plan and a Gold Family Plan?
+                    </button>
+                </h2>
+                <div id="collapse2" class="accordion-collapse collapse" aria-labelledby="faq2" data-bs-parent="#faqAccordion">
+                    <div class="accordion-body">
+                        Gold Family Plan allows sharing all benefits with 4 others, including bookshelves and bookmarks.
+                    </div>
+                </div>
+            </div>
+            <div class="accordion-item">
+                <h2 class="accordion-header" id="faq3">
+                    <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#collapse3" aria-expanded="false" aria-controls="collapse3">
+                        How do I add/remove members to my Gold Family Plan?
+                    </button>
+                </h2>
+                <div id="collapse3" class="accordion-collapse collapse" aria-labelledby="faq3" data-bs-parent="#faqAccordion">
+                    <div class="accordion-body">
+                        Go to account settings and use Family Management tools to add/remove members.
+                    </div>
+                </div>
+            </div>
+            <div class="accordion-item">
+                <h2 class="accordion-header" id="faq4">
+                    <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#collapse4" aria-expanded="false" aria-controls="collapse4">
+                        Can a Free Member BookChat with a Gold Member?
+                    </button>
+                </h2>
+                <div id="collapse4" class="accordion-collapse collapse" aria-labelledby="faq4" data-bs-parent="#faqAccordion">
+                    <div class="accordion-body">
+                        Yes. BookChat is enabled with Gold and Free plan members with some access limitations for Free plan.
+                    </div>
+                </div>
+            </div>
+            <div class="accordion-item">
+                <h2 class="accordion-header" id="faq5">
+                    <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#collapse5" aria-expanded="false" aria-controls="collapse5">
+                        Is there any time or book restric for reading sessions?
+                    </button>
+                </h2>
+                <div id="collapse5" class="accordion-collapse collapse" aria-labelledby="faq5" data-bs-parent="#faqAccordion">
+                    <div class="accordion-body">
+                        No. Gold plan offers unlimited reading, but Free plan is limited in library access.
+                    </div>
+                </div>
+            </div>
+            <div class="accordion-item">
+                <h2 class="accordion-header" id="faq6">
+                    <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#collapse6" aria-expanded="false" aria-controls="collapse6">
+                        Is a credit card required at signup if I'm signing up for a Free Membership?
+                    </button>
+                </h2>
+                <div id="collapse6" class="accordion-collapse collapse" aria-labelledby="faq6" data-bs-parent="#faqAccordion">
+                    <div class="accordion-body">
+                        No. Free plan lets you access without payment info.
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+{% endblock %}

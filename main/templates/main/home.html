@@ -1,0 +1,99 @@
+{% extends "main/base.html" %}
+{% load static %}
+{% block title %}Home | KidsReading{% endblock %}
+
+{% block content %}
+
+<!-- Top Section: Blue background, iPad image -->
+<div class="container-fluid px-0" style="background: #144276;">
+    <div class="container py-5">
+        <div class="row align-items-center">
+            <div class="col-md-6 text-white mb-4 mb-md-0">
+                <h2 class="fw-bold mb-2">Read together<br>from anywhere</h2>
+                <p class="mb-3">Connect with loved ones using BookChat’s digitized storybooks and secure video chat — all you need is an internet connection!</p>
+                <a href="#" class="btn btn-warning fw-bold px-4 me-3">START NOW</a>
+                <a href="#" class="btn btn-outline-light fw-bold px-4">WATCH IT IN ACTION</a>
+            </div>
+            <div class="col-md-6 text-center">
+                <img src="{% static 'image/ipad-kid.jpg' %}" alt="Kids reading on iPad" class="img-fluid" style="max-width:350px;">
+            </div>
+        </div>
+    </div>
+</div>
+
+<!-- Section 2: Laptop and text on white -->
+<div class="container py-5">
+    <div class="row align-items-center">
+        <div class="col-md-6 text-center mb-4 mb-md-0 order-md-2">
+            <img src="{% static 'image/laptop.jpg' %}" alt="BookChat Laptop" class="img-fluid" style="max-width:320px;">
+        </div>
+        <div class="col-md-6 order-md-1">
+            <h5 class="fw-bold mb-2">More storytime means more quality time</h5>
+            <p class="mb-3 text-muted">Start reading together, even when you’re apart. Digitized storybooks bring your family closer than ever.</p>
+            <a href="#" class="btn btn-warning fw-bold px-4">LEARN MORE</a>
+        </div>
+    </div>
+</div>
+
+<!-- Section 3: Family grid -->
+<div class="container-fluid py-5" style="background: #e8f2f8;">
+    <div class="container">
+        <div class="row align-items-center">
+            <div class="col-md-6 mb-4 mb-md-0">
+                <h5 class="fw-bold mb-2">Give the whole family the gift of reading</h5>
+                <p class="mb-3 text-muted">Invite up to 4 loved ones to join your Gold Family Plan. Now everybody can enjoy books — no matter where they live!</p>
+                <a href="#" class="btn btn-warning fw-bold px-4">START YOUR FAMILY PLAN</a>
+            </div>
+            <div class="col-md-6 text-center">
+                <img src="{% static 'image/family-grid.jpg' %}" alt="Family plan" class="img-fluid" style="max-width:300px;">
+            </div>
+        </div>
+    </div>
+</div>
+
+<!-- Section 4: Light blue, How does BookChat work? -->
+<div class="container-fluid py-5" style="background: #b8e2f4;">
+    <div class="container">
+        <div class="row align-items-center">
+            <div class="col-md-6 mb-3 mb-md-0">
+                <img src="{% static 'image/child-photo.jpg' %}" alt="Child bookchat" class="img-fluid" style="max-width:220px;">
+            </div>
+            <div class="col-md-6">
+                <h6 class="fw-bold mb-2">How does BookChat work?</h6>
+                <p class="mb-3 text-muted">Schedule a reading session, connect your loved ones, and pick your favorite digitized storybooks — BookChat handles the rest!</p>
+                <a href="#" class="btn btn-warning fw-bold px-4">LEARN MORE</a>
+            </div>
+        </div>
+    </div>
+</div>
+
+<!-- Section 5: Open book, dark blue text, border top-->
+<div class="container py-5 border-top">
+    <div class="row align-items-center">
+        <div class="col-md-8">
+            <h6 class="fw-bold mb-2">A good book can bridge any distance</h6>
+            <p class="mb-3 text-muted">Find comfort, joy, and learning with your family wherever you are.<br>Join BookChat today — memberships available now.</p>
+            <a href="#" class="btn btn-warning fw-bold px-4">START YOUR FREE TRIAL</a>
+        </div>
+        <div class="col-md-4 text-center">
+            <img src="{% static 'image/book-open.jpg' %}" alt="Open book" class="img-fluid" style="max-width:150px;">
+        </div>
+    </div>
+</div>
+
+<!-- Section 6: Footer partners -->
+<div class="container-fluid" style="background: #a5143b;">
+    <div class="container py-3 text-center text-white">
+        <div class="row align-items-center justify-content-center">
+            <div class="col-auto">
+                <span class="fw-bold">In association with BookChat’s trusted partners:</span>
+            </div>
+            <div class="col-auto">
+                <img src="{% static 'image/partner-aarp.jpg' %}" alt="AARP" style="height:32px;">
+                <img src="{% static 'image/partner-meyer.jpg' %}" alt="Meyer" style="height:32px;">
+            </div>
+        </div>
+    </div>
+</div>
+
+{% endblock %}
